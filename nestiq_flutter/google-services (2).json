@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "195594533748",
+    "project_id": "nestiq-15f33",
+    "storage_bucket": "nestiq-15f33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195594533748:android:d1ba391538dcac7fdcca21",
+        "android_client_info": {
+          "package_name": "com.nestiq.nestiq_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgsJd4-Q1YRooID6DMyCM2Zqc_YxBch_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
